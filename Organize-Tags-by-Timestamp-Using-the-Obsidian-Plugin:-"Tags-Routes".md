@@ -24,7 +24,7 @@ To achieve this, you can utilize an Obsidian plugin named "Latex Suite." Configu
     return match[1] + " " + moment(new Date()).format('YYYY-MM-DD HH:mm:ss');
   },
   options: "t"
-}
+},
 ```
 
 This pattern supports tags in English and Chinese characters. For other languages, you can adjust the regex pattern definition: `trigger: /(#[a-zA-Z0-9\/_\-\u400-\u9fa5]+\ *)/`.
