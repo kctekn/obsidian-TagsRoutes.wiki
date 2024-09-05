@@ -22,11 +22,11 @@
 
 For example: if you tag things with followig tags in a myFile-1.md:
 - paragrap-1 \#myTag/mySubTag-1/mySub-Tag-2
-- paragraph-2 \#myTag/mySubTag-1/
+- paragraph-2 \#myTag/mySubTag-1
 - paragraph-3 \#myTag/mySubTag-1/mySub-Other-Tag
 
 In myFile-2.md, it has:
-- paragraph-4 \#myTag/mySubTag-1/
+- paragraph-4 \#myTag/mySubTag-1
 
 You will see this hierarchy in the graph:
 
